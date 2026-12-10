@@ -1,0 +1,8 @@
+.glade/
+.idea/
+build/
+*/buld/
+local.properties
+*.iml
+.env
+google-services.json
