@@ -56,7 +56,25 @@ MedReminder/
 
 ## 📸 Application Screenshots
 
-*Screenshots will be added soon.*
+## 📸 Application Screenshots
+
+### Screen 1
+![MedReminder Screenshot 1](WhatsApp%20Image%202026-12-11%20at%206.47.45%20PM.jpeg)
+
+### Screen 2
+![MedReminder Screenshot 2](WhatsApp%20Image%202026-12-11%20at%206.47.46%20PM%20%281%29.jpeg)
+
+### Screen 3
+![MedReminder Screenshot 3](WhatsApp%20Image%202026-12-11%20at%206.47.46%20PM%20%282%29.jpeg)
+
+### Screen 4
+![MedReminder Screenshot 4](WhatsApp%20Image%202026-12-11%20at%206.47.46%20PM.jpeg)
+
+### Screen 5
+![MedReminder Screenshot 5](WhatsApp%20Image%202026-12-11%20at%206.47.47%20PM%20%281%29.jpeg)
+
+### Screen 6
+![MedReminder Screenshot 6](WhatsApp%20Image%202026-12-11%20at%206.47.47%20PM.jpeg)
 
 ## 🎯 Project Information
 
