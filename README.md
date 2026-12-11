@@ -56,8 +56,6 @@ MedReminder/
 
 ## 📸 Application Screenshots
 
-## 📸 Application Screenshots
-
 ### Screen 1
 ![MedReminder Screenshot 1](WhatsApp%20Image%202026-12-11%20at%206.47.45%20PM.jpeg)
 
